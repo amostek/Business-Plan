@@ -30,7 +30,7 @@ November 25, 2025
 
 ## Executive Summary
 
-Beauty Full Day, LLC is a woman-owned, LGBTQ-led organic body care business based in Blaine, Minnesota, serving the Twin Cities and beyond. Founded in the early 2010s, the company specializes in all-natural, water-free body care products designed for sensitive skin.
+Beauty Full Day, LLC is a woman-owned, LGBTQ-led organic body care business based in Blaine, Minnesota, serving the Twin Cities and beyond. Founded in 2015 by Jes Mostek, the company specializes in all-natural, water-free body care products designed for sensitive skin.
 
 Our product line includes the Rescue line (water-free lotions including Rescue Salve, Rescue Balm, and Rescue Serum for eczema and sensitive skin), a complete facial care line, aluminum-free crème deodorants in six scents, aromatherapy sprays, talc-free baby powder, muscle balm, DEET-free bug spray, pet and child-safe sunblock, and anti-itch roll-on (Butterfly Kisses).
 
@@ -49,7 +49,7 @@ This business plan outlines our path to sustainable growth that supports living 
 
 ## Background and History
 
-Beauty Full Day began in the early 2010s as a grassroots venture, starting at craft fairs and farmers' markets throughout the Twin Cities area. The business was built on a foundation of creating all-natural, organic body care products without water whenever possible, thereby avoiding the need for preservatives and making products especially suitable for sensitive skin.
+Beauty Full Day was founded in 2015 by Jes Mostek as a grassroots venture, starting at craft fairs and farmers' markets throughout the Twin Cities area. The business was built on a foundation of creating all-natural, organic body care products without water whenever possible, thereby avoiding the need for preservatives and making products especially suitable for sensitive skin.
 
 The company experienced significant growth in its early years, developing a thriving online store and establishing wholesale relationships with natural food stores, co-ops, gift shops, and salons across the Midwest and beyond. The business was on a rapid growth trajectory until the COVID-19 pandemic significantly impacted operations.
 
