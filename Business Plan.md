@@ -38,14 +38,14 @@ Our product line includes the Rescue line (water-free lotions including Rescue S
 **Tagline:** "Nature Loves You"
 
 After experiencing setbacks during COVID-19, Beauty Full Day is positioned for strategic growth. Our strategic goals include:
-- Building sustainable revenue base to $200,000+ annually, enabling employment expansion
-- Creating flexible employment opportunities supporting 10-20 part-time positions over 5-7 years
+- Building sustainable revenue to support current team, then expanding employment opportunities
+- Creating flexible employment through phased approach: sustaining 5 contractors (2026-2028), W-2 conversion and modest additions (2029-2031), scaled expansion to 10-15+ positions (2032-2036+)
 - Increasing wholesale distribution to natural food stores, co-ops, gift shops, and salons across the Midwest and beyond
 - Developing bulk-size products for salon and professional use
 - Building community outreach programs in the Twin Cities
 - Establishing Beauty Full Day as a recognized brand committed to social equity, environmental sustainability, and supporting underrepresented communities
 
-This business plan outlines our path to sustainable growth that supports living wages, community involvement, and positive social impact through realistic, phased expansion.
+This business plan outlines our path to sustainable growth with realistic employment milestones tied to revenue performance, ensuring financial health while supporting living wages and positive social impact.
 
 ---
 
@@ -74,10 +74,12 @@ The business is now positioned to move beyond recovery and into a new phase of s
 ### Primary Goals
 
 1. **Workforce Development & Revenue Growth**: 
-   - **Phase 1 (Years 1-2)**: Maintain current contract employee model while driving revenue to $100,000-150,000 annually
-   - **Phase 2 (Years 3-4)**: Reach $200,000+ revenue threshold enabling 1-3 full-time employees at living wages
-   - **Phase 3 (Years 5-7)**: Scale to support 10-20 part-time positions or equivalent full-time staff through sustainable revenue growth to $500,000-1,000,000+ annually
+   - **Phase 1 (2026-2028)**: Sustain current 5 contractors with variable hours, focus 100% on revenue growth ($44K→$60K→$70K). NO new hires, maintain 1099 contractor model to minimize overhead.
+   - **Phase 2 (2029-2031)**: At $150K-200K revenue, begin W-2 conversion of core team (Alex, Melanie first), add 1-2 part-time positions. Team grows to 6-7 people total.
+   - **Phase 3 (2032-2035)**: At $250K-500K revenue, measured expansion to 8-12 positions (mix of full-time and part-time). Core W-2 team plus flexible contractor pool.
+   - **Phase 4 (2036+)**: At $750K-$1M+ revenue, support 12-20 positions. Timeline is 10-12 years, not 5-7 years.
    - All positions compensated at Twin Cities living wage ($20-22/hour minimum)
+   - **Critical Reality**: Current $50,440 payroll requires $168K revenue to be sustainable at 30% labor ratio. Investment capital bridges gap during growth phase.
 
 2. **Production Scaling**: Expand production capacity to meet increased demand through:
    - Larger production facilities
@@ -103,23 +105,32 @@ The business is now positioned to move beyond recovery and into a new phase of s
 
 ### Success Metrics
 
-**Year 1-2:**
-- Revenue growth to $75,000-100,000 annually
+**Phase 1: Survival & Sustainability (2026-2028)**
+- Revenue growth: $44K → $60K → $70K annually
 - Rebuild wholesale customer base to 15-25 active accounts
 - Launch professional/bulk product line
-- Maintain current contract workforce (5 employees, 46 hrs/week)
+- **Employment**: Maintain current 5 contractors (1099), NO new hires
+- Variable hours scale with revenue (46-55 hrs/week range)
+- Secure $50K-80K investment to bridge payroll gap
 
-**Year 3-4:**
+**Phase 2: Stabilization & W-2 Conversion (2029-2031)**
 - Revenue growth to $150,000-250,000 annually
 - Expand wholesale to 30-50 active accounts across Midwest
-- Hire 1-3 full-time employees at living wages
-- Establish community outreach program
+- **Employment**: Convert 1-3 core contractors to W-2, add 1-2 part-time positions (6-7 people total)
+- Begin community outreach program
+- Achieve positive cash flow / break-even
 
-**Year 5-7:**
-- Revenue growth to $500,000-1,000,000+ annually
-- Support 10-20 part-time positions or equivalent full-time staff at living wages
+**Phase 3: Measured Expansion (2032-2035)**
+- Revenue growth to $300,000-500,000 annually
+- **Employment**: Grow to 8-12 positions (mix of FT/PT, W-2 and contractors)
 - Strong brand recognition in Twin Cities and regional markets
 - Sustainable business model supporting community impact initiatives
+
+**Phase 4: Scaled Operations (2036+)**
+- Revenue growth to $750,000-1,000,000+ annually
+- **Employment**: Support 12-20 positions at living wages
+- Regional/national distribution established
+- Full community impact program operational
 
 ---
 
@@ -788,6 +799,7 @@ Beauty Full Day's revenue projections incorporate three scenarios reflecting dif
 **Wholesale Margin Analysis**:
 - Retail price represents 2x wholesale cost
 - Production costs (COGS) estimated at 25-35% of retail price
+  - *Note*: Detailed cost-per-product analysis scheduled for 2026 to provide precise COGS by product line (Rescue Line, Deodorants, Outdoor Products, etc.) based on actual ingredient costs, labor time, and packaging materials
 - Wholesale gross margin: 15-25% (industry standard for handmade natural products)
 - Direct/online gross margin: 65-75% (after COGS, no retailer cut)
 
@@ -833,8 +845,13 @@ Beauty Full Day's revenue projections incorporate three scenarios reflecting dif
 | **Monthly Loss** | ($4,603) | ($4,453) | ($4,303) | **($13,359)** | ($4,003) | ($3,953) | ($3,753) | **($11,709)** | ($4,988) | ($5,088) | ($4,495) | **($14,571)** | ($4,103) | ($4,103) | ($4,203) | **($12,409)** | **($51,948)** |
 
 **2026 Expense Notes**:
-- **Labor**: Melanie's hours increase to 15-20 hrs/week in Q3 (peak production season)
-- **Production**: Costs scale with revenue (ingredients, packaging, shipping to wholesale accounts)
+- **Labor**: Variable costs scale with business growth
+  - *Production/Packaging (Melanie, Kristy)*: Hours increase proportionally with sales volume. Melanie scales from 10 hrs/week (low revenue months) to 15-20 hrs/week in Q3 (peak production season). Kristy's packaging hours increase as order volume grows.
+  - *Sales (Alex, John)*: Hours increase to drive sales growth. More wholesale outreach, account management, and customer service as revenue ramps.
+  - *Marketing (Erin)*: Fixed 5 hrs/week for social media consistency
+  - Labor costs in table reflect estimates; actual hours will flex based on monthly revenue and order volume
+- **Production**: Material costs scale with revenue (ingredients, packaging materials, shipping to wholesale accounts)
+  - *Note*: Comprehensive cost-per-product analysis scheduled for 2026 to refine COGS estimates by product line
 - **Facility**: Fixed rent/utilities (~$1,200/month)
 - **Marketing/Sales**: Social media setup costs Q1, samples/travel for wholesale, paid ads minimal Year 1
 - **Administrative**: Insurance, licenses, bookkeeping, misc
@@ -855,8 +872,12 @@ Beauty Full Day's revenue projections incorporate three scenarios reflecting dif
 | **2027 Total** | **$53,148** | **$15,100** | **$14,400** | **$12,600** | **$7,850** | **$103,098** | **$60,500** | **($42,598)** |
 
 **2027 Expense Notes**:
-- Labor remains constant (same team structure)
-- Production costs increase with revenue scale (25% of revenue)
+- Labor reflects same team structure but hours scale with revenue growth
+  - Production/packaging hours increase proportionally with higher sales volume
+  - Sales hours increase to manage growing wholesale account base and market expansion
+  - Total labor hours estimated at 50-55 hrs/week average (vs 46 hrs/week in 2026)
+- Production costs increase with revenue scale (~25% of revenue)
+  - Cost-per-product data will refine these estimates once analysis complete
 - Marketing increases to $12,600 annually (includes $500-800 paid ads, influencer partnerships)
 - Still operating at loss but improving (-$42,598 vs -$51,948 in 2026)
 
@@ -873,8 +894,11 @@ Beauty Full Day's revenue projections incorporate three scenarios reflecting dif
 | **2028 Total** | **$53,148** | **$17,450** | **$15,600** | **$13,900** | **$8,950** | **$109,048** | **$69,900** | **($39,148)** |
 
 **2028 Expense Notes**:
-- Labor constant (no new hires until revenue exceeds $75K+)
-- Production costs 25% of revenue
+- Labor: Same team, no new hires until revenue exceeds $75K+, but hours continue scaling
+  - Production/packaging hours increase with higher revenue and order volume
+  - Sales hours support larger wholesale account base, regional expansion, professional product line
+  - Total labor hours estimated at 55-60 hrs/week average (vs 50-55 in 2027)
+- Production costs ~25% of revenue (refined by cost-per-product analysis)
 - Facility costs increase slightly (modest expansion or co-packing fees)
 - Marketing at $13,900 (includes $800-1,200 paid ads, influencer collaborations, professional photography)
 - Loss decreasing but still negative until revenue reaches ~$85K-90K for break-even
@@ -952,22 +976,35 @@ Beauty Full Day's revenue projections incorporate three scenarios reflecting dif
 
 **Critical Finding**: None of the revenue scenarios can sustainably support even **one** full-time employee at living wage under standard business model assumptions (25% labor ratio).
 
-**Path Forward Options:**
+**Path Forward - Phased Employment Strategy:**
 
-1. **Hybrid Ownership Model**: Owners work for reduced compensation initially, scaling personal income as business grows
+**PHASE 1 (2026-2028): Current Team Sustainability**
+- **Challenge**: $50,440 payroll on $44K-70K revenue = 72-114% labor ratio (unsustainable)
+- **Strategy**: Maintain 5 contractors as 1099, NO new hires, variable hours scale with revenue
+- **Investment**: $50K-80K external capital bridges payroll gap during growth
+- **Goal**: Revenue growth to $168K to sustainably support current team at 30% labor ratio
+- **W-2 Conversion**: NOT feasible - would add $8,903/year in employer costs we cannot afford
 
-2. **Revenue Target Adjustment**: To support 10 employees at living wages requires:
-   - 10 employees × $43,680 = $436,800 annual payroll
-   - At 25% labor ratio: **$1,747,200 annual revenue needed**
-   - This is **24x current performance**, requiring 5-7 year timeline minimum
+**PHASE 2 (2029-2031): W-2 Conversion & Modest Growth**
+- **Trigger**: Revenue reaches $150K-200K sustained
+- **Strategy**: Convert 1-3 core contractors to W-2 (Alex, Melanie first for operational continuity)
+- **New Hires**: Add 1-2 part-time positions only if revenue exceeds $200K
+- **Team Size**: 6-7 people total (mix of W-2 and remaining contractors)
+- **Labor Ratio**: Target 28-32% of revenue
 
-3. **Part-Time Employment Strategy**: Support 10-20 part-time positions (15-20 hrs/week) rather than full-time:
-   - 15 employees × 20 hrs/week × $22/hr × 52 weeks = $343,200
-   - At 25% labor ratio: **$1,372,800 annual revenue needed**
+**PHASE 3 (2032-2035): Measured Expansion**
+- **Trigger**: Revenue reaches $250K-500K sustained
+- **Strategy**: Convert remaining contractors to W-2, add 2-5 new positions
+- **Team Size**: 8-12 positions (mix of full-time core + part-time flexible)
+- **Revenue Milestones**: $250K = +1-2 positions | $350K = +3-4 positions | $500K = +5-7 positions
 
-4. **Contract/Gig Model**: Continue current contract employee approach, scaling hours as revenue allows
+**PHASE 4 (2036+): Scaled Employment**
+- **Trigger**: Revenue reaches $750K-$1M+
+- **Team Size**: 12-20 positions at living wages
+- **Timeline**: 10-12 years from now (2036-2038), not 5-7 years
+- **Revenue Required**: $1M for 15 employees at $43,680/year (30% labor ratio sustainable)
 
-**Recommended Approach**: Maintain current contract structure in Year 1, focusing maximum resources on revenue growth. Re-evaluate employment expansion when annual revenue reaches $200,000+ (sustainable base for 1-2 full-time employees).
+**Critical Reality**: None of the 3-year revenue scenarios ($33K-96K range) can sustainably support current payroll without investment capital. Employment expansion is 8-10 years away, not 3-5 years. Must focus on revenue first, employment second.
 
 ---
 
