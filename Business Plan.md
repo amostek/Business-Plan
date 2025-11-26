@@ -71,7 +71,7 @@ The business is now positioned to move beyond recovery and into a new phase of s
 
 ### Primary Goals
 
-1. **Workforce Expansion**: Grow the business to support 10-15-20 employees within the next 2-3 years, providing living wages without compromising business sustainability
+1. **Workforce Expansion**: Grow the business to support 10-20 employees within the next 2-3 years, providing living wages without compromising business sustainability
 
 2. **Production Scaling**: Expand production capacity to meet increased demand through:
    - Larger production facilities
@@ -223,7 +223,7 @@ Growing segment of consumers who actively support:
 ### Direct Competitors
 
 #### National Natural Body Care Brands
-- **Examples**: Dr. Bronner's, Burt's Bees, Alba Botanica, Everyone
+- **Examples**: Dr. Bronner's, Burt's Bees, Alba Botanica, Everyone, Native (deodorant)
 - **Strengths**: Established brand recognition, wide distribution, economies of scale, lower price points
 - **Weaknesses**: Less specialized for sensitive skin, often water-based with preservatives, less personal connection, not locally made
 
