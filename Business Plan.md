@@ -16,15 +16,16 @@ November 25, 2025
 
 1. [Executive Summary](#executive-summary)
 2. [Background and History](#background-and-history)
-3. [Business Goals and Objectives](#business-goals-and-objectives)
-4. [Description of Products/Services](#description-of-productsservices)
-5. [Market Description/Assessment](#market-descriptionassessment)
-6. [Competition Assessment](#competition-assessment)
-7. [Marketing Strategies](#marketing-strategies)
-8. [Manufacturing Plans](#manufacturing-plans)
-9. [Pro Forma Financial Analysis](#pro-forma-financial-analysis)
-10. [Contingency Plans](#contingency-plans)
-11. [Appendices](#appendices)
+3. [Financial History](#financial-history)
+4. [Business Goals and Objectives](#business-goals-and-objectives)
+5. [Description of Products/Services](#description-of-productsservices)
+6. [Market Description/Assessment](#market-descriptionassessment)
+7. [Competition Assessment](#competition-assessment)
+8. [Marketing Strategies](#marketing-strategies)
+9. [Manufacturing Plans](#manufacturing-plans)
+10. [Pro Forma Financial Analysis](#pro-forma-financial-analysis)
+11. [Contingency Plans](#contingency-plans)
+12. [Appendices](#appendices)
 
 ---
 
@@ -36,14 +37,15 @@ Our product line includes the Rescue line (water-free lotions including Rescue S
 
 **Tagline:** "Nature Loves You"
 
-After experiencing setbacks during COVID-19, Beauty Full Day is positioned for rapid growth. Our strategic goals include:
-- Expanding production capacity to support 10-20 employees within the next few years
+After experiencing setbacks during COVID-19, Beauty Full Day is positioned for strategic growth. Our strategic goals include:
+- Building sustainable revenue base to $200,000+ annually, enabling employment expansion
+- Creating flexible employment opportunities supporting 10-20 part-time positions over 5-7 years
 - Increasing wholesale distribution to natural food stores, co-ops, gift shops, and salons across the Midwest and beyond
 - Developing bulk-size products for salon and professional use
 - Building community outreach programs in the Twin Cities
 - Establishing Beauty Full Day as a recognized brand committed to social equity, environmental sustainability, and supporting underrepresented communities
 
-This business plan outlines our path to sustainable growth that supports living wages, community involvement, and positive social impact.
+This business plan outlines our path to sustainable growth that supports living wages, community involvement, and positive social impact through realistic, phased expansion.
 
 ---
 
@@ -71,7 +73,11 @@ The business is now positioned to move beyond recovery and into a new phase of s
 
 ### Primary Goals
 
-1. **Workforce Expansion**: Grow the business to support 10-20 employees within the next 2-3 years, providing living wages without compromising business sustainability
+1. **Workforce Development & Revenue Growth**: 
+   - **Phase 1 (Years 1-2)**: Maintain current contract employee model while driving revenue to $100,000-150,000 annually
+   - **Phase 2 (Years 3-4)**: Reach $200,000+ revenue threshold enabling 1-3 full-time employees at living wages
+   - **Phase 3 (Years 5-7)**: Scale to support 10-20 part-time positions or equivalent full-time staff through sustainable revenue growth to $500,000-1,000,000+ annually
+   - All positions compensated at Twin Cities living wage ($20-22/hour minimum)
 
 2. **Production Scaling**: Expand production capacity to meet increased demand through:
    - Larger production facilities
@@ -97,11 +103,23 @@ The business is now positioned to move beyond recovery and into a new phase of s
 
 ### Success Metrics
 
-- Revenue growth supporting 10-20 employee salaries at living wages
-- Expansion of wholesale customer base by [target percentage/number]
-- Launch of professional/bulk product line within [timeframe]
-- Establishment of community outreach program within [timeframe]
-- Brand recognition in Twin Cities market
+**Year 1-2:**
+- Revenue growth to $75,000-100,000 annually
+- Rebuild wholesale customer base to 15-25 active accounts
+- Launch professional/bulk product line
+- Maintain current contract workforce (5 employees, 46 hrs/week)
+
+**Year 3-4:**
+- Revenue growth to $150,000-250,000 annually
+- Expand wholesale to 30-50 active accounts across Midwest
+- Hire 1-3 full-time employees at living wages
+- Establish community outreach program
+
+**Year 5-7:**
+- Revenue growth to $500,000-1,000,000+ annually
+- Support 10-20 part-time positions or equivalent full-time staff at living wages
+- Strong brand recognition in Twin Cities and regional markets
+- Sustainable business model supporting community impact initiatives
 
 ---
 
@@ -130,12 +148,15 @@ Aluminum-free crème deodorants available in six different scents
 #### Aromatherapy & Wellness
 - Aromatherapy sprays (three scents)
 - Muscle balm for sore muscles
-- Anti-itch roll-on (Butterfly Kisses)
+- Foaming hand soap (seasonal scents)
+- Natural lip balm
+- Aloe spray
 
-#### Family & Outdoor Products
-- Talc-free baby powder
-- DEET-free bug spray (effective against ticks, mosquitoes, and biting flies)
+#### Outdoor Products
+- DEET-free bug spray (SWAT Force - effective against ticks, mosquitoes, and biting flies)
 - Sunblock (safe for pets, children, and faces)
+- Anti-itch roll-on (Butterfly Kisses)
+- Talc-free baby powder (Simply Dry!)
 
 ### Product Characteristics
 
@@ -316,6 +337,126 @@ Growing segment of consumers who actively support:
    - Customer testimonials and stories
    - Minnesota nature photography and connection to local environment
 
+#### Social Media Marketing Plan
+
+**Platform Focus**: Instagram (primary) + TikTok (growth) + Facebook (maintenance)
+
+**Team Resources**: 7 hours/week total
+- Erin (Marketing): 5 hrs/week - content creation, strategy, analytics
+- Alex (Sales/Management): 2 hrs/week - community engagement, sales perspective
+
+**Investment**: Erin's time ($5,200 annually) + $500-1,200/year paid advertising (Years 2-3)
+- *Note: Alex's 2 hrs/week reallocated from existing sales hours*
+
+**3-Year Revenue Impact Projections**:
+
+**Important Context**: Beauty Full Day has been historically inconsistent with social media and marketing. This will be the first sustained, consistent social media effort. Projections reflect building from minimal existing presence.
+
+| Year | Strategy Phase | Revenue Impact | Revenue Lift | ROI |
+|------|----------------|----------------|--------------|-----|
+| 2026 | Foundation Building | 3-8% | $1,300-$3,500 | 0.25x-0.67x |
+| 2027 | Growth & Momentum | 12-18% | $7,300-$10,900 | 1.4x-2.1x |
+| 2028 | Maturity & Scale | 18-25% | $12,600-$17,500 | 2.4x-3.4x |
+
+**3-Year Cumulative**: $21,200-$31,900 revenue lift | 1.2x-1.8x overall ROI
+
+*Year 1 expectations reduced due to starting from near-zero social presence and building audience from scratch. Years 2-3 show stronger returns as consistency compounds.*
+
+**Year 1 (2026) - Foundation Building**:
+- **Total: 7 hrs/week** (Erin 5 hrs + Alex 2 hrs)
+- **Start Date**: Week 2 of December 2025 (Erin begins)
+- **Starting Point**: Minimal existing social media presence due to historical inconsistency - building audience from near-zero
+- Target followers: Instagram 500-1,000 | TikTok 300-1,500 | Facebook maintain 200-400
+- Content themes: Sensitive skin education, eczema testimonials, ingredient spotlights, production BTS, Minnesota nature
+- **Realistic expectation**: Year 1 focuses on establishing presence and building trust; significant revenue impact expected in Years 2-3 as consistency proves credibility
+
+**Content Ramp-Up Schedule (Dec 2025 - Feb 2026)**:
+
+*Weeks 1-2 (Dec 9-22, 2025):* **Planning & Setup Phase**
+- 0 posts published (building content backlog)
+- Account audit and optimization (bios, highlights, branding consistency)
+- Archive or delete inconsistent/outdated posts to establish fresh, professional presence
+- Content strategy development and editorial calendar creation
+- Photography/video asset creation (building initial content library)
+- Establish brand voice and visual guidelines
+- Scheduling 2-3 weeks ahead
+
+*Weeks 3-4 (Dec 23-Jan 5):* **Soft Launch**
+- Instagram: 2 posts/week, 3-4 stories/week, 1 Reel/week
+- TikTok: 2 videos/week
+- Facebook: 1 post/week (cross-posted)
+- Focus: Introduction posts, product highlights
+
+*Weeks 5-6 (Jan 6-19):* **Building Momentum**
+- Instagram: 3-4 posts/week, 5-6 stories/week, 2 Reels/week
+- TikTok: 3-4 videos/week
+- Facebook: 1-2 posts/week
+- Focus: Educational content, customer testimonials
+
+*Weeks 7-8 (Jan 20-Feb 2):* **Approaching Target**
+- Instagram: 4-5 posts/week, daily stories, 3 Reels/week
+- TikTok: 4-5 videos/week
+- Facebook: 2 posts/week
+- Focus: Mix of education, products, behind-the-scenes
+
+*Week 9+ (Feb 3+):* **Full Capacity**
+- Instagram: 5-7 posts/week, daily stories, 3-4 Reels/week
+  - Erin: Content creation, posting, strategy
+  - Alex: Community engagement, DM responses, sales insights
+- TikTok: 5-6 videos/week leveraging trends and education
+  - Erin: Video creation and editing
+  - Alex: Engagement and comments
+- Facebook: 2-3 posts/week (cross-posting and community engagement)
+
+**Year 2 (2027) - Growth & Optimization**:
+- Instagram Shopping integration, micro-influencer collaborations
+- TikTok daily posts with "Skincare 101" educational series
+- User-generated content campaigns (#MyRescueStory)
+- Target followers: Instagram 2,500-4,000 | TikTok 2,000-5,000
+- Add $500-800 in paid ads for product launches
+
+**Year 3 (2028) - Maturity & Scale**:
+- Established content calendar with community-driven content
+- Influencer partnerships in eczema and natural beauty communities
+- TikTok viral optimization (1-2 viral videos per quarter expected)
+- Target followers: Instagram 5,000-8,000 | TikTok 5,000-15,000
+- Add $800-1,200 in strategic paid advertising
+
+**Why Instagram + TikTok**:
+- TikTok engagement rate 7x higher than other platforms (5.96% vs 0.2% for Pinterest)
+- Instagram Shopping enables direct product sales
+- TikTok's "Skincare TikTok" community perfect for sensitive skin/eczema education
+- Both platforms excel at video content (product demos, before/after, education)
+- Viral potential: Single TikTok can reach 100K+ views organically
+- Combined platforms capture 18-54 age demographic
+- 7 hrs/week enables consistent posting critical for algorithm success
+- Alex's involvement brings sales perspective and faster customer engagement
+
+**Team Division of Labor**:
+- **Erin** (5 hrs/week): Content strategy, creation (posts/videos), editing, analytics, campaign planning
+- **Alex** (2 hrs/week): Community management (comments/DMs), sales-focused content input, wholesale inquiry follow-up, brand voice consistency
+
+**Success Metrics**:
+
+*Year 1 (Building from minimal presence):*
+- Instagram: >1.0% engagement rate, 8-12% monthly follower growth
+- TikTok: >4% engagement rate, 300+ average views per video, viral videos 0-1/quarter
+- Website traffic from social: 10-15% of total traffic by end of Year 1
+- Conversion rate: 1-3% from social traffic (lower as building trust with new audience)
+- Track wholesale inquiries generated from social proof
+
+*Year 2 (Consistency paying off):*
+- Instagram: >1.5% engagement rate, 10-15% monthly follower growth
+- TikTok: >5% engagement rate, 500+ average views per video, viral videos 1-2/quarter
+- Website traffic from social: 25-35% of total traffic
+- Conversion rate: 2-4% from social traffic
+
+*Year 3 (Established presence):*
+- Instagram: >2.0% engagement rate (audience loyalty built)
+- TikTok: >6% engagement rate, 1,000+ average views, viral videos 2-3/quarter
+- Website traffic from social: 35-45% of total traffic
+- Conversion rate: 3-5% from social traffic
+
 #### Community Engagement
 1. **Local Partnerships**: Collaborate with other Twin Cities businesses and organizations aligned with company values
 2. **LGBTQ+ Community Events**: Participate in Pride events and support LGBTQ+ causes
@@ -435,7 +576,28 @@ Regardless of production method:
 - Regular quality audits
 - Maintain water-free formulations and preservation-free commitment
 
-### Production Staffing
+### Current Staffing Structure
+
+Beauty Full Day currently operates with five contract employees:
+
+| Employee | Role | Hours/Week | Hourly Rate | Annual Cost |
+|----------|------|------------|-------------|-------------|
+| Alex | Sales/Management | 10 | $20 | $10,400 |
+| John | Sales | 20 | $20 | $20,800 |
+| Kristy | Packaging | 1 | $20 | $1,040 |
+| Melanie | Production | 10* | $25 | $13,000 |
+| Erin | Marketing | 5 | $20 | $5,200 |
+| **TOTAL** | | **46/week** | | **$50,440** |
+
+*Melanie increases to 15-20 hours/week during peak quarters
+
+**Quarterly Payroll**: $12,610 regular / $14,235-$15,860 peak quarters  
+**Monthly Average**: $4,203  
+**Full-Time Equivalent**: 1.15 FTE
+
+This represents a significant increase from 2024 historical payroll ($6,232), reflecting recent expansion of sales, marketing, and production capacity.
+
+### Production Staffing Growth Plan
 
 - Production manager (Year 1-2)
 - Production staff: 3-5 employees (Phase 2)
@@ -444,72 +606,305 @@ Regardless of production method:
 
 ---
 
-## Pro Forma Financial Analysis
+## Financial History
 
-*[Note: This section requires detailed financial projections including startup/expansion costs, revenue projections, expense forecasts, cash flow analysis, and break-even analysis. The following provides a framework for development.]*
+### Revenue Performance (2015-2024)
+
+Beauty Full Day achieved peak performance in **2019 with $56,858 in sales** ($71,785 in 2025 dollars when adjusted for inflation). The business experienced three distinct phases:
+
+**Growth Phase (2017-2019):** Revenue grew from $29,512 to $56,858, driven primarily by wholesale expansion. By 2019, wholesale represented 89% of sales ($50,540) with the business operating at peak profitability ($22,133 profit).
+
+**COVID Impact (2020-2021):** Sales declined 48% in 2020 to $29,523. Wholesale accounts dropped from $50,540 to $21,917 (-57%), while direct/online sales increased 20% to $7,606 as the business pivoted online.
+
+**Stabilization Phase (2022-2024):** Revenue averaged $19,934 annually. Wholesale further declined to $9,217/year average (82% below peak), while direct/online sales grew to $10,717/year average (70% above pre-COVID levels), becoming the majority revenue source at 54%.
+
+### Business Model Evolution
+
+The company has undergone a fundamental channel shift:
+- **Pre-COVID (2017-2019):** 86% wholesale, 14% direct/online
+- **Post-COVID (2022-2024):** 46% wholesale, 54% direct/online
+
+While wholesale collapsed, direct/online sales demonstrated resilience and growth, with 2023 achieving the highest direct sales year ever at $11,839 (versus $6,318 peak in 2019).
+
+### Financial Gap Analysis
+
+To return to 2019 performance in real terms, Beauty Full Day must recover approximately **$43,721 in annual revenue** (inflation-adjusted). This requires both rebuilding wholesale relationships and continuing direct/online growth momentum.
+
+---
+
+## Pro Forma Financial Analysis
 
 ### Financial Goals & Assumptions
 
-**Primary Financial Objective**: Generate sufficient revenue and profit to support 10-20 employees at living wages while maintaining business sustainability and funding community initiatives.
+**Primary Financial Objective**: Build sustainable revenue growth enabling employment expansion while maintaining profitability and funding community initiatives.
 
-**Living Wage Assumption**: $[amount] per hour / $[amount] annual salary (based on Twin Cities living wage calculations)
+**Living Wage Commitment**: All employees compensated at minimum $20-22 per hour / $41,600-45,760 annually (Twin Cities living wage)
 
-**Growth Timeline**: 3-year plan to reach 15-employee capacity
+**Phased Growth Timeline**: 
+- **Years 1-3**: Revenue recovery and growth phase ($45K-$70K to $100K-150K)
+- **Years 4-5**: Employment expansion phase ($150K-250K revenue, 1-3 full-time employees)
+- **Years 6-7**: Scaled operations ($500K-1M+ revenue, 10-20 part-time positions or equivalent)
 
-### Revenue Projections
+**Historical Context**: 2019 peak revenue of $56,858 equals $73,436 in 2026 dollars when adjusted for inflation. Initial projections focus on recovering to and exceeding this inflation-adjusted benchmark before major employment expansion.
 
-#### Year 1
-- **Wholesale Revenue**: Rebuilding customer base, [estimated sales]
-- **Online/Direct Sales**: [estimated sales]
-- **New Product Line**: Professional/bulk sizes development
-- **Total Revenue**: $[amount]
+### Three-Scenario Revenue Projections (2026-2028)
 
-#### Year 2
-- **Wholesale Revenue**: Expanded distribution, [estimated sales]
-- **Online/Direct Sales**: [estimated sales]
-- **Professional Product Line**: Initial salon/spa sales, [estimated sales]
-- **Total Revenue**: $[amount]
+Beauty Full Day's revenue projections incorporate three scenarios reflecting different rates of wholesale recovery and direct/online growth, with all figures inflation-adjusted to future dollars.
 
-#### Year 3
-- **Wholesale Revenue**: Established growth, [estimated sales]
-- **Online/Direct Sales**: [estimated sales]
-- **Professional Product Line**: Expanded professional accounts, [estimated sales]
-- **Total Revenue**: $[amount]
+#### Scenario 1: Conservative (70% Confidence)
+*Modest wholesale recovery, steady direct growth*
 
-### Expense Projections
+| Year | Wholesale | Direct/Online | Total Revenue | Channel Mix | vs 2019 Peak |
+|------|-----------|---------------|---------------|-------------|--------------|
+| 2026 | $19,600 | $14,100 | **$33,700** | 58% / 42% | 46% |
+| 2027 | $30,000 | $15,700 | **$45,700** | 66% / 34% | 61% |
+| 2028 | $37,500 | $17,400 | **$54,900** | 68% / 32% | 72% |
 
-#### Production Costs
-- Ingredients and materials
-- Packaging and labeling
-- Co-packing fees (if applicable)
-- Quality control
+**3-Year Total**: $134,300 | **Annual Average**: $44,800
 
-#### Facility Costs
-- Rent/lease or mortgage
-- Utilities
-- Equipment
-- Cooling systems
-- Maintenance
+**Assumptions:**
+- Wholesale recovers to 30-55% of 2019 peak
+- Direct/online grows 10-30% above 2023 peak
+- Focus on maintaining current direct customers while slowly rebuilding wholesale
 
-#### Labor Costs
-- Owner/manager salaries
-- Production staff (scaling to 10-20 employees)
-- Benefits
-- Payroll taxes
+---
 
-#### Marketing & Sales
-- Website and e-commerce
-- Social media and content marketing
-- Wholesale sales efforts
-- Events and sampling
-- Promotional materials
+#### Scenario 2: Moderate - BASE CASE (50% Confidence)
+*Strong wholesale recovery, good direct growth*
 
-#### Administrative
-- Insurance
-- Licenses and permits
-- Professional services (accounting, legal)
-- Office expenses
-- Miscellaneous
+| Year | Wholesale | Direct/Online | Total Revenue | Channel Mix | vs 2019 Peak |
+|------|-----------|---------------|---------------|-------------|--------------|
+| 2026 | $29,400 | $14,800 | **$44,200** | 67% / 33% | 60% |
+| 2027 | $43,400 | $17,100 | **$60,500** | 72% / 28% | 81% |
+| 2028 | $51,100 | $18,800 | **$69,900** | 73% / 27% | 91% |
+
+**3-Year Total**: $174,600 | **Annual Average**: $58,200
+
+**Assumptions:**
+- Wholesale recovers to 45-75% of 2019 peak
+- Direct/online grows 15-40% above 2023 peak
+- Active wholesale account development with sustained direct marketing
+- This is our **recommended base case projection**
+
+---
+
+#### Base Case Monthly/Quarterly Revenue Breakdown
+
+**2026 Monthly Revenue Projections** (Total: $44,200):
+
+| Month | Wholesale | Direct/Online | Total | Notes |
+|-------|-----------|---------------|-------|-------|
+| Jan | $1,800 | $1,000 | **$2,800** | Post-holiday slowdown, social media launching |
+| Feb | $2,000 | $1,100 | **$3,100** | Building wholesale pipeline |
+| Mar | $2,200 | $1,200 | **$3,400** | First new accounts closing |
+| Apr | $2,400 | $1,200 | **$3,600** | Spring restocking begins |
+| May | $2,600 | $1,300 | **$3,900** | Farmers market season starts |
+| Jun | $2,700 | $1,400 | **$4,100** | Peak outdoor product demand |
+| Jul | $2,500 | $1,300 | **$3,800** | Summer wholesale reorders |
+| Aug | $2,400 | $1,200 | **$3,600** | Continued summer sales |
+| Sep | $2,500 | $1,300 | **$3,800** | Back-to-school/fall prep |
+| Oct | $2,600 | $1,300 | **$3,900** | Holiday inventory buildup |
+| Nov | $2,700 | $1,400 | **$4,100** | Holiday sales begin |
+| Dec | $2,600 | $1,400 | **$4,000** | Holiday peak, gift sets |
+| **2026 Total** | **$29,400** | **$14,800** | **$44,200** | **Avg: $3,683/mo** |
+
+**Revenue Build Pattern**: Slow start (Q1: $9,300) ramping to stronger finish (Q4: $12,000) as wholesale accounts come online and social media gains traction.
+
+---
+
+**2027 Quarterly Revenue Projections** (Total: $60,500):
+
+| Quarter | Wholesale | Direct/Online | Total | Channel Mix | Notes |
+|---------|-----------|---------------|-------|-------------|-------|
+| Q1 2027 | $9,500 | $3,800 | **$13,300** | 71% / 29% | Winter lull, established accounts reordering |
+| Q2 2027 | $10,800 | $4,200 | **$15,000** | 72% / 28% | Spring restocking, new account onboarding |
+| Q3 2027 | $11,300 | $4,500 | **$15,800** | 72% / 28% | Summer peak, professional line launching |
+| Q4 2027 | $11,800 | $4,600 | **$16,400** | 72% / 28% | Holiday season, influencer campaigns |
+| **2027 Total** | **$43,400** | **$17,100** | **$60,500** | **72% / 28%** | **37% growth YoY** |
+
+**Key Drivers**: Established wholesale relationships reordering regularly, professional/bulk products contributing 5-8% of wholesale, social media marketing hitting stride (12-18% revenue impact).
+
+---
+
+**2028 Quarterly Revenue Projections** (Total: $69,900):
+
+| Quarter | Wholesale | Direct/Online | Total | Channel Mix | Notes |
+|---------|-----------|---------------|-------|-------------|-------|
+| Q1 2028 | $11,400 | $4,300 | **$15,700** | 73% / 27% | Wholesale maturity, predictable ordering |
+| Q2 2028 | $12,500 | $4,600 | **$17,100** | 73% / 27% | Regional expansion, new markets |
+| Q3 2028 | $13,300 | $4,900 | **$18,200** | 73% / 27% | Peak wholesale season |
+| Q4 2028 | $13,900 | $5,000 | **$18,900** | 74% / 26% | Holiday peak, salon bulk orders |
+| **2028 Total** | **$51,100** | **$18,800** | **$69,900** | **73% / 27%** | **16% growth YoY** |
+
+**Key Drivers**: Wholesale channel fully rebuilt (75% of 2019 peak), geographic expansion beyond Minnesota, professional products 8-10% of wholesale, mature social media presence (18-25% revenue impact).
+
+---
+
+#### Scenario 3: Aggressive (30% Confidence)
+*Full wholesale recovery plus expansion, strong direct growth*
+
+| Year | Wholesale | Direct/Online | Total Revenue | Channel Mix | vs 2019 Peak |
+|------|-----------|---------------|---------------|-------------|--------------|
+| 2026 | $39,200 | $15,400 | **$54,600** | 72% / 28% | 74% |
+| 2027 | $56,700 | $18,400 | **$75,100** | 76% / 24% | 100% |
+| 2028 | $74,900 | $20,800 | **$95,700** | 78% / 22% | 125% |
+
+**3-Year Total**: $225,400 | **Annual Average**: $75,100
+
+**Assumptions:**
+- Wholesale recovers to 60-110% of 2019 peak (exceeding historical best by Year 3)
+- Direct/online grows 20-55% above 2023 peak
+- Requires exceptional execution and market expansion
+- Best-case scenario if all growth initiatives succeed
+
+---
+
+### Revenue Strategy by Channel
+
+**Wholesale Revenue Strategy:**
+- **Year 1**: Systematic outreach to former accounts; rebuild relationships in Twin Cities and Minnesota
+- **Year 2**: Expand to regional natural food stores and co-ops; launch professional/bulk product line for salons
+- **Year 3**: Geographic expansion beyond Minnesota; established account reorders; new market penetration
+
+**Direct/Online Revenue Strategy:**
+- **Year 1**: Optimize e-commerce platform; maintain farmers market presence; grow social media
+- **Year 2**: Expand digital marketing; increase customer retention; develop subscription offerings
+- **Year 3**: Scale successful tactics; explore additional online marketplaces; content marketing maturity
+
+### Revenue Assumptions & Market Conditions
+
+#### Wholesale Pricing Structure
+
+**Wholesale Discount**: All wholesale customers receive **50% off retail prices** across all products.
+
+**Example Pricing**:
+- Herbal Deodorant: $18 retail → $9 wholesale
+- Rescue Salve (small): $35 retail → $17.50 wholesale  
+- Rescue Salve (large): $52 retail → $26 wholesale
+- Perfecting Serum: $52 retail → $26 wholesale
+- SWAT Force Bug Repellant (small): $8 retail → $4 wholesale
+- Rescue Line Gift Set: $83 retail → $41.50 wholesale
+
+**Wholesale Margin Analysis**:
+- Retail price represents 2x wholesale cost
+- Production costs (COGS) estimated at 25-35% of retail price
+- Wholesale gross margin: 15-25% (industry standard for handmade natural products)
+- Direct/online gross margin: 65-75% (after COGS, no retailer cut)
+
+**Channel Profitability**:
+- **Wholesale**: Lower margin but higher volume, broader market reach, brand visibility
+- **Direct/Online**: Higher margin, direct customer relationships, brand control
+- **Strategy**: Balanced channel mix (67-73% wholesale, 27-33% direct) leverages wholesale volume with direct margin
+
+**Price Review Planned**: Product prices have not been adjusted in multiple years. A comprehensive price review is scheduled for 2026 to account for:
+- Ingredient cost increases (inflation impact on organic materials)
+- Increased labor costs (living wage commitment)
+- Market positioning analysis
+- Competitive pricing research
+- Potential 10-20% price increases across product lines to maintain sustainable margins
+
+#### Market Conditions & Sales Assumptions
+
+**Sales Capacity**: Projections based on increased sales effort from current ~10 hours/week to consistent 30 hours/week of active wholesale outreach, direct sales, and marketing activities.
+
+**Wholesale Recovery Rate**: Former customers represent significant opportunity. Many accounts were lost due to reduced capacity during COVID rather than product/market fit issues. Conservative estimates assume 25-40% recovery rate of former accounts.
+
+**Direct/Online Growth**: Historical data shows consistent year-over-year growth in direct sales (2020-2023), with 2023 achieving highest direct sales ever ($11,839). Projections assume this momentum continues with enhanced marketing.
+
+**Inflation Adjustment**: All projections use estimated inflation rates (2.3% for 2026, 2.2% for 2027, 2.1% for 2028) to ensure realistic future dollar planning.
+
+**Professional/Bulk Product Line**: Assumed to contribute 5-10% of wholesale revenue in Years 2-3 as salon market develops.
+
+### Expense Projections (Base Case Scenario)
+
+#### 2026 Monthly Expense Breakdown
+
+**Labor Costs** (Fixed: $4,203/month regular, $4,745-5,288/month peak quarters):
+
+| Expense Category | Jan | Feb | Mar | Q1 Total | Apr | May | Jun | Q2 Total | Jul | Aug | Sep | Q3 Total | Oct | Nov | Dec | Q4 Total | **2026 Total** |
+|------------------|-----|-----|-----|----------|-----|-----|-----|----------|-----|-----|-----|----------|-----|-----|-----|----------|----------------|
+| **Labor** | $4,203 | $4,203 | $4,203 | **$12,609** | $4,203 | $4,203 | $4,203 | **$12,609** | $5,288 | $5,288 | $4,745 | **$15,321** | $4,203 | $4,203 | $4,203 | **$12,609** | **$53,148** |
+| **Production Costs** | $700 | $750 | $850 | **$2,300** | $900 | $1,000 | $1,050 | **$2,950** | $950 | $900 | $950 | **$2,800** | $1,000 | $1,100 | $1,200 | **$3,300** | **$11,350** |
+| **Facility** | $1,200 | $1,200 | $1,200 | **$3,600** | $1,200 | $1,200 | $1,200 | **$3,600** | $1,200 | $1,200 | $1,200 | **$3,600** | $1,200 | $1,200 | $1,200 | **$3,600** | **$14,400** |
+| **Marketing/Sales** | $800 | $900 | $850 | **$2,550** | $800 | $950 | $900 | **$2,650** | $850 | $800 | $850 | **$2,500** | $1,000 | $1,100 | $1,000 | **$3,100** | **$10,800** |
+| **Administrative** | $500 | $500 | $600 | **$1,600** | $500 | $500 | $500 | **$1,500** | $500 | $500 | $550 | **$1,550** | $600 | $600 | $600 | **$1,800** | **$6,450** |
+| **TOTAL EXPENSES** | **$7,403** | **$7,553** | **$7,703** | **$22,659** | **$7,603** | **$7,853** | **$7,853** | **$23,309** | **$8,788** | **$8,688** | **$8,295** | **$25,771** | **$8,003** | **$8,203** | **$8,203** | **$24,409** | **$96,148** |
+| **Revenue** | $2,800 | $3,100 | $3,400 | **$9,300** | $3,600 | $3,900 | $4,100 | **$11,600** | $3,800 | $3,600 | $3,800 | **$11,200** | $3,900 | $4,100 | $4,000 | **$12,000** | **$44,200** |
+| **Monthly Loss** | ($4,603) | ($4,453) | ($4,303) | **($13,359)** | ($4,003) | ($3,953) | ($3,753) | **($11,709)** | ($4,988) | ($5,088) | ($4,495) | **($14,571)** | ($4,103) | ($4,103) | ($4,203) | **($12,409)** | **($51,948)** |
+
+**2026 Expense Notes**:
+- **Labor**: Melanie's hours increase to 15-20 hrs/week in Q3 (peak production season)
+- **Production**: Costs scale with revenue (ingredients, packaging, shipping to wholesale accounts)
+- **Facility**: Fixed rent/utilities (~$1,200/month)
+- **Marketing/Sales**: Social media setup costs Q1, samples/travel for wholesale, paid ads minimal Year 1
+- **Administrative**: Insurance, licenses, bookkeeping, misc
+- **Critical**: $51,948 operating loss in 2026 requires investment capital to bridge gap
+
+---
+
+#### 2027-2028 Quarterly Expense Projections
+
+**2027 Quarterly Expenses** (Total: $72,500):
+
+| Quarter | Labor | Production | Facility | Marketing/Sales | Administrative | **Total Expenses** | Revenue | Profit/Loss |
+|---------|-------|------------|----------|------------------|----------------|-------------------|---------|-------------|
+| Q1 2027 | $12,609 | $3,300 | $3,600 | $2,800 | $1,800 | **$24,109** | $13,300 | **($10,809)** |
+| Q2 2027 | $12,609 | $3,750 | $3,600 | $3,200 | $1,850 | **$25,009** | $15,000 | **($10,009)** |
+| Q3 2027 | $15,321 | $3,950 | $3,600 | $3,100 | $2,000 | **$27,971** | $15,800 | **($12,171)** |
+| Q4 2027 | $12,609 | $4,100 | $3,600 | $3,500 | $2,200 | **$26,009** | $16,400 | **($9,609)** |
+| **2027 Total** | **$53,148** | **$15,100** | **$14,400** | **$12,600** | **$7,850** | **$103,098** | **$60,500** | **($42,598)** |
+
+**2027 Expense Notes**:
+- Labor remains constant (same team structure)
+- Production costs increase with revenue scale (25% of revenue)
+- Marketing increases to $12,600 annually (includes $500-800 paid ads, influencer partnerships)
+- Still operating at loss but improving (-$42,598 vs -$51,948 in 2026)
+
+---
+
+**2028 Quarterly Expenses** (Total: $83,900):
+
+| Quarter | Labor | Production | Facility | Marketing/Sales | Administrative | **Total Expenses** | Revenue | Profit/Loss |
+|---------|-------|------------|----------|------------------|----------------|-------------------|---------|-------------|
+| Q1 2028 | $12,609 | $3,900 | $3,900 | $3,200 | $2,100 | **$25,709** | $15,700 | **($10,009)** |
+| Q2 2028 | $12,609 | $4,275 | $3,900 | $3,500 | $2,150 | **$26,434** | $17,100 | **($9,334)** |
+| Q3 2028 | $15,321 | $4,550 | $3,900 | $3,400 | $2,300 | **$29,471** | $18,200 | **($11,271)** |
+| Q4 2028 | $12,609 | $4,725 | $3,900 | $3,800 | $2,400 | **$27,434** | $18,900 | **($8,534)** |
+| **2028 Total** | **$53,148** | **$17,450** | **$15,600** | **$13,900** | **$8,950** | **$109,048** | **$69,900** | **($39,148)** |
+
+**2028 Expense Notes**:
+- Labor constant (no new hires until revenue exceeds $75K+)
+- Production costs 25% of revenue
+- Facility costs increase slightly (modest expansion or co-packing fees)
+- Marketing at $13,900 (includes $800-1,200 paid ads, influencer collaborations, professional photography)
+- Loss decreasing but still negative until revenue reaches ~$85K-90K for break-even
+
+---
+
+#### Expense Summary (3-Year Base Case)
+
+| Year | Revenue | Total Expenses | Operating Loss | Loss % of Revenue | Cumulative Loss |
+|------|---------|----------------|----------------|-------------------|-----------------|
+| 2026 | $44,200 | $96,148 | ($51,948) | 117.5% | ($51,948) |
+| 2027 | $60,500 | $103,098 | ($42,598) | 70.4% | ($94,546) |
+| 2028 | $69,900 | $109,048 | ($39,148) | 56.0% | ($133,694) |
+
+**Critical Findings**:
+- Business operates at loss through 2028 under current staffing model
+- Cumulative 3-year loss: **$133,694** 
+- This represents the **investment gap** that must be covered by:
+  - External investment ($50K-$80K recommended)
+  - Owner capital/reduced compensation
+  - Grant funding
+  - Revenue from sources not in base projections
+
+**Break-Even Analysis**:
+- At current expense structure (~$109K annually by 2028), break-even requires **~$110K-115K annual revenue**
+- This milestone achievable in 2029-2030 with continued growth trajectory
+- Path to profitability requires either:
+  1. Revenue growth to $110K+ (realistic by 2029-2030)
+  2. Expense reduction (reduce hours/staff to match revenue)
+  3. Combination: moderate revenue growth + careful expense management
 
 ### Capital Requirements
 
@@ -539,7 +934,40 @@ Regardless of production method:
 
 **Key Question**: Can the business support 10-20 employees at living wages while remaining profitable?
 
-*[Detailed analysis needed showing revenue per employee, labor cost as percentage of revenue, and sustainable growth model]*
+**Current Reality Check:**
+- **Current workforce**: 4 contract employees, 41 hours/week total, $45,240 annual cost
+- **Goal workforce**: 10-20 employees at living wages ($41,600-$45,760 each = $416,000-$915,200 annual)
+- **Gap**: Need to grow payroll capacity by **820% to 1,900%**
+
+**Labor Cost Sustainability by Scenario:**
+
+| Scenario | 3-Yr Avg Revenue | Sustainable Labor @ 25%* | Employees Supported** |
+|----------|------------------|--------------------------|----------------------|
+| Conservative | $44,800 | $11,200 | 0.3 employees |
+| Base Case | $58,200 | $14,550 | 0.3 employees |
+| Aggressive | $75,100 | $18,775 | 0.4 employees |
+
+*Industry standard: labor should be ~25% of revenue for product businesses  
+**At living wage of $43,680 average (midpoint of $41,600-$45,760)
+
+**Critical Finding**: None of the revenue scenarios can sustainably support even **one** full-time employee at living wage under standard business model assumptions (25% labor ratio).
+
+**Path Forward Options:**
+
+1. **Hybrid Ownership Model**: Owners work for reduced compensation initially, scaling personal income as business grows
+
+2. **Revenue Target Adjustment**: To support 10 employees at living wages requires:
+   - 10 employees × $43,680 = $436,800 annual payroll
+   - At 25% labor ratio: **$1,747,200 annual revenue needed**
+   - This is **24x current performance**, requiring 5-7 year timeline minimum
+
+3. **Part-Time Employment Strategy**: Support 10-20 part-time positions (15-20 hrs/week) rather than full-time:
+   - 15 employees × 20 hrs/week × $22/hr × 52 weeks = $343,200
+   - At 25% labor ratio: **$1,372,800 annual revenue needed**
+
+4. **Contract/Gig Model**: Continue current contract employee approach, scaling hours as revenue allows
+
+**Recommended Approach**: Maintain current contract structure in Year 1, focusing maximum resources on revenue growth. Re-evaluate employment expansion when annual revenue reaches $200,000+ (sustainable base for 1-2 full-time employees).
 
 ---
 
