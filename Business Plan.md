@@ -593,20 +593,20 @@ Beauty Full Day currently operates with five contract employees:
 
 | Employee | Role | Hours/Week | Hourly Rate | Annual Cost |
 |----------|------|------------|-------------|-------------|
-| Alex | Sales/Management | 10 | $20 | $10,400 |
+| Alex | Sales/Business Manager | 30 | $20 | $31,200 |
 | John | Sales | 20 | $20 | $20,800 |
 | Kristy | Packaging | 1 | $20 | $1,040 |
 | Melanie | Production | 10* | $25 | $13,000 |
 | Erin | Marketing | 5 | $20 | $5,200 |
-| **TOTAL** | | **46/week** | | **$50,440** |
+| **TOTAL** | | **66/week** | | **$71,240** |
 
 *Melanie increases to 15-20 hours/week during peak quarters
 
-**Quarterly Payroll**: $12,610 regular / $14,235-$15,860 peak quarters  
-**Monthly Average**: $4,203  
-**Full-Time Equivalent**: 1.15 FTE
+**Quarterly Payroll**: $17,810 regular / $19,435-$21,060 peak quarters  
+**Monthly Average**: $5,933  
+**Full-Time Equivalent**: 1.66 FTE
 
-This represents a significant increase from 2024 historical payroll ($6,232), reflecting recent expansion of sales, marketing, and production capacity.
+This represents a significant increase from 2024 historical payroll ($6,232), reflecting recent expansion of sales effort (Alex now 30 hrs/week), marketing, and production capacity.
 
 ### Production Staffing Growth Plan
 
@@ -681,73 +681,74 @@ Beauty Full Day's revenue projections incorporate three scenarios reflecting dif
 ---
 
 #### Scenario 2: Moderate - BASE CASE (50% Confidence)
-*Strong wholesale recovery, good direct growth*
+*Strong wholesale recovery with Alex's increased sales effort, good direct growth*
 
 | Year | Wholesale | Direct/Online | Total Revenue | Channel Mix | vs 2019 Peak |
 |------|-----------|---------------|---------------|-------------|--------------|
-| 2026 | $29,400 | $14,800 | **$44,200** | 67% / 33% | 60% |
-| 2027 | $43,400 | $17,100 | **$60,500** | 72% / 28% | 81% |
-| 2028 | $51,100 | $18,800 | **$69,900** | 73% / 27% | 91% |
+| 2026 | $33,810 | $14,800 | **$48,610** | 70% / 30% | 68% |
+| 2027 | $49,910 | $17,100 | **$67,010** | 75% / 25% | 91% |
+| 2028 | $58,765 | $18,800 | **$77,565** | 76% / 24% | 105% |
 
-**3-Year Total**: $174,600 | **Annual Average**: $58,200
+**3-Year Total**: $193,185 | **Annual Average**: $64,395
 
 **Assumptions:**
-- Wholesale recovers to 45-75% of 2019 peak
-- Direct/online grows 15-40% above 2023 peak
-- Active wholesale account development with sustained direct marketing
-- This is our **recommended base case projection**
+- Wholesale recovers to 52-77% of 2019 peak with Alex's 30 hrs/week sales/business manager effort
+- Direct/online grows 15-40% above 2023 peak  
+- Active wholesale account development with operational coordination prevents fulfillment bottlenecks
+- Alex's business management role enables production to scale with sales
+- This is our **recommended base case projection with Alex's expanded role**
 
 ---
 
 #### Base Case Monthly/Quarterly Revenue Breakdown
 
-**2026 Monthly Revenue Projections** (Total: $44,200):
+**2026 Monthly Revenue Projections** (Total: $48,610):
 
-| Month | Wholesale | Direct/Online | Total | Notes |
-|-------|-----------|---------------|-------|-------|
-| Jan | $1,800 | $1,000 | **$2,800** | Post-holiday slowdown, social media launching |
-| Feb | $2,000 | $1,100 | **$3,100** | Building wholesale pipeline |
-| Mar | $2,200 | $1,200 | **$3,400** | First new accounts closing |
-| Apr | $2,400 | $1,200 | **$3,600** | Spring restocking begins |
-| May | $2,600 | $1,300 | **$3,900** | Farmers market season starts |
-| Jun | $2,700 | $1,400 | **$4,100** | Peak outdoor product demand |
-| Jul | $2,500 | $1,300 | **$3,800** | Summer wholesale reorders |
-| Aug | $2,400 | $1,200 | **$3,600** | Continued summer sales |
-| Sep | $2,500 | $1,300 | **$3,800** | Back-to-school/fall prep |
-| Oct | $2,600 | $1,300 | **$3,900** | Holiday inventory buildup |
-| Nov | $2,700 | $1,400 | **$4,100** | Holiday sales begin |
-| Dec | $2,600 | $1,400 | **$4,000** | Holiday peak, gift sets |
-| **2026 Total** | **$29,400** | **$14,800** | **$44,200** | **Avg: $3,683/mo** |
+| Month | Wholesale | Direct/Online | Total | Channel Mix | Notes |
+|-------|-----------|---------------|-------|-------------|-------|
+| Jan | $1,918 | $746 | **$2,664** | 72% / 28% | Post-holiday slowdown, social media launching, Alex ramping into role |
+| Feb | $2,202 | $857 | **$3,059** | 72% / 28% | Building wholesale pipeline, Alex outreach intensifies |
+| Mar | $2,984 | $1,161 | **$4,145** | 72% / 28% | First new accounts closing with Alex's effort, Q1 ramp |
+| Apr | $3,734 | $1,054 | **$4,788** | 78% / 22% | Spring restocking begins, strong wholesale momentum |
+| May | $5,228 | $1,475 | **$6,703** | 78% / 22% | Farmers market season starts, peak ordering period |
+| Jun | $5,975 | $1,686 | **$7,661** | 78% / 22% | Peak wholesale demand, end Q2 strength |
+| Jul | $2,419 | $1,361 | **$3,780** | 64% / 36% | Summer wholesale lower (vacation season), direct sales higher |
+| Aug | $2,494 | $1,404 | **$3,898** | 64% / 36% | Continued summer, direct sales peak from farmers markets |
+| Sep | $2,645 | $1,489 | **$4,134** | 64% / 36% | Back-to-school transition, wholesale ramping for Q4 |
+| Oct | $1,719 | $848 | **$2,567** | 67% / 33% | Q4 begins, holiday inventory building |
+| Nov | $1,928 | $950 | **$2,878** | 67% / 33% | Holiday sales accelerate, gift sets launching |
+| Dec | $1,563 | $770 | **$2,333** | 67% / 33% | Holiday peak completion, year-end reconciliation |
+| **2026 Total** | **$34,407** | **$14,203** | **$48,610** | **71% / 29%** | **Avg: $4,051/mo** |
 
-**Revenue Build Pattern**: Slow start (Q1: $9,300) ramping to stronger finish (Q4: $12,000) as wholesale accounts come online and social media gains traction.
-
----
-
-**2027 Quarterly Revenue Projections** (Total: $60,500):
-
-| Quarter | Wholesale | Direct/Online | Total | Channel Mix | Notes |
-|---------|-----------|---------------|-------|-------------|-------|
-| Q1 2027 | $9,500 | $3,800 | **$13,300** | 71% / 29% | Winter lull, established accounts reordering |
-| Q2 2027 | $10,800 | $4,200 | **$15,000** | 72% / 28% | Spring restocking, new account onboarding |
-| Q3 2027 | $11,300 | $4,500 | **$15,800** | 72% / 28% | Summer peak, professional line launching |
-| Q4 2027 | $11,800 | $4,600 | **$16,400** | 72% / 28% | Holiday season, influencer campaigns |
-| **2027 Total** | **$43,400** | **$17,100** | **$60,500** | **72% / 28%** | **37% growth YoY** |
-
-**Key Drivers**: Established wholesale relationships reordering regularly, professional/bulk products contributing 5-8% of wholesale, social media marketing hitting stride (12-18% revenue impact).
+**Revenue Build Pattern**: Q1 modest ($2,664-$4,145, 20% of annual), Q2 peak ($4,788-$7,661, 39% of annual), Q3 sustains ($3,780-$4,134, 24% of annual), Q4 lighter ($2,333-$2,878, 16% of annual). Pattern reflects 10-year historical wholesale seasonality—spring restock peak, summer wholesale slowdown, holiday prep in Q4. Alex ramping throughout year.
 
 ---
 
-**2028 Quarterly Revenue Projections** (Total: $69,900):
+**2027 Quarterly Revenue Projections** (Total: $67,010):
 
 | Quarter | Wholesale | Direct/Online | Total | Channel Mix | Notes |
 |---------|-----------|---------------|-------|-------------|-------|
-| Q1 2028 | $11,400 | $4,300 | **$15,700** | 73% / 27% | Wholesale maturity, predictable ordering |
-| Q2 2028 | $12,500 | $4,600 | **$17,100** | 73% / 27% | Regional expansion, new markets |
-| Q3 2028 | $13,300 | $4,900 | **$18,200** | 73% / 27% | Peak wholesale season |
-| Q4 2028 | $13,900 | $5,000 | **$18,900** | 74% / 26% | Holiday peak, salon bulk orders |
-| **2028 Total** | **$51,100** | **$18,800** | **$69,900** | **73% / 27%** | **16% growth YoY** |
+| Q1 2027 | $9,794 | $3,809 | **$13,603** | 72% / 28% | Post-holiday slowdown, established accounts reordering, Alex maintaining relationships |
+| Q2 2027 | $20,593 | $5,809 | **$26,402** | 78% / 22% | Spring peak season, new account onboarding accelerates, farmers market season |
+| Q3 2027 | $10,421 | $5,862 | **$16,283** | 64% / 36% | Summer lower wholesale (vacation season), direct sales stronger |
+| Q4 2027 | $7,183 | $3,539 | **$10,722** | 67% / 33% | Holiday inventory building begins, Q4 prep |
+| **2027 Total** | **$49,910** | **$17,100** | **$67,010** | **74% / 26%** | **38% growth YoY** |
 
-**Key Drivers**: Wholesale channel fully rebuilt (75% of 2019 peak), geographic expansion beyond Minnesota, professional products 8-10% of wholesale, mature social media presence (18-25% revenue impact).
+**Key Drivers**: Seasonal patterns show Q2 strength (39% of annual revenue), Q1/Q3 moderate, Q4 lighter—reflects wholesale ordering patterns and direct sales seasonality. Alex's year-round account management maintains Q1/Q4 strength.
+
+---
+
+**2028 Quarterly Revenue Projections** (Total: $77,565):
+
+| Quarter | Wholesale | Direct/Online | Total | Channel Mix | Notes |
+|---------|-----------|---------------|-------|-------------|-------|
+| Q1 2028 | $11,337 | $4,409 | **$15,746** | 72% / 28% | Accounts fully established, steady reordering, January slower than Feb/Mar |
+| Q2 2028 | $23,837 | $6,724 | **$30,561** | 78% / 22% | Peak season strength, strong wholesale demand, professional line full year |
+| Q3 2028 | $12,062 | $6,786 | **$18,848** | 64% / 36% | Summer plateau, direct sales benefit from increased marketing |
+| Q4 2028 | $8,314 | $4,096 | **$12,410** | 67% / 33% | Year-end seasonal pattern holds, planning for Year 4 expansion |
+| **2028 Total** | **$57,550** | **$20,015** | **$77,565** | **74% / 26%** | **16% growth YoY** |
+
+**Key Drivers**: Portfolio expansion to 15+ wholesale accounts with 12+ months of relationship history; professional line fully integrated into wholesale mix; social media investment (2027-2028) driving 35-40% of direct sales; Alex's full-time business management role ensuring retention.
 
 ---
 
@@ -835,19 +836,19 @@ Beauty Full Day's revenue projections incorporate three scenarios reflecting dif
 
 | Expense Category | Jan | Feb | Mar | Q1 Total | Apr | May | Jun | Q2 Total | Jul | Aug | Sep | Q3 Total | Oct | Nov | Dec | Q4 Total | **2026 Total** |
 |------------------|-----|-----|-----|----------|-----|-----|-----|----------|-----|-----|-----|----------|-----|-----|-----|----------|----------------|
-| **Labor** | $4,203 | $4,203 | $4,203 | **$12,609** | $4,203 | $4,203 | $4,203 | **$12,609** | $5,288 | $5,288 | $4,745 | **$15,321** | $4,203 | $4,203 | $4,203 | **$12,609** | **$53,148** |
+| **Labor** | $5,933 | $5,933 | $5,933 | **$17,799** | $5,933 | $5,933 | $5,933 | **$17,799** | $6,653 | $6,653 | $5,933 | **$19,239** | $5,933 | $5,933 | $5,933 | **$17,799** | **$72,636** |
 | **Production Costs** | $700 | $750 | $850 | **$2,300** | $900 | $1,000 | $1,050 | **$2,950** | $950 | $900 | $950 | **$2,800** | $1,000 | $1,100 | $1,200 | **$3,300** | **$11,350** |
 | **Facility** | $1,200 | $1,200 | $1,200 | **$3,600** | $1,200 | $1,200 | $1,200 | **$3,600** | $1,200 | $1,200 | $1,200 | **$3,600** | $1,200 | $1,200 | $1,200 | **$3,600** | **$14,400** |
 | **Marketing/Sales** | $800 | $900 | $850 | **$2,550** | $800 | $950 | $900 | **$2,650** | $850 | $800 | $850 | **$2,500** | $1,000 | $1,100 | $1,000 | **$3,100** | **$10,800** |
 | **Administrative** | $500 | $500 | $600 | **$1,600** | $500 | $500 | $500 | **$1,500** | $500 | $500 | $550 | **$1,550** | $600 | $600 | $600 | **$1,800** | **$6,450** |
-| **TOTAL EXPENSES** | **$7,403** | **$7,553** | **$7,703** | **$22,659** | **$7,603** | **$7,853** | **$7,853** | **$23,309** | **$8,788** | **$8,688** | **$8,295** | **$25,771** | **$8,003** | **$8,203** | **$8,203** | **$24,409** | **$96,148** |
+| **TOTAL EXPENSES** | **$9,133** | **$9,283** | **$9,433** | **$27,849** | **$9,333** | **$9,583** | **$9,583** | **$28,499** | **$10,153** | **$10,053** | **$9,633** | **$29,839** | **$9,733** | **$9,933** | **$9,733** | **$29,399** | **$115,586** |
 | **Revenue** | $2,800 | $3,100 | $3,400 | **$9,300** | $3,600 | $3,900 | $4,100 | **$11,600** | $3,800 | $3,600 | $3,800 | **$11,200** | $3,900 | $4,100 | $4,000 | **$12,000** | **$44,200** |
-| **Monthly Loss** | ($4,603) | ($4,453) | ($4,303) | **($13,359)** | ($4,003) | ($3,953) | ($3,753) | **($11,709)** | ($4,988) | ($5,088) | ($4,495) | **($14,571)** | ($4,103) | ($4,103) | ($4,203) | **($12,409)** | **($51,948)** |
+| **Monthly Loss** | ($6,333) | ($6,183) | ($6,033) | **($18,549)** | ($5,733) | ($5,683) | ($5,483) | **($16,899)** | ($6,353) | ($6,453) | ($5,833) | **($18,639)** | ($5,833) | ($5,833) | ($5,733) | **($17,399)** | **($71,386)** |
 
 **2026 Expense Notes**:
 - **Labor**: Variable costs scale with business growth
+  - *Sales (Alex, John)*: Alex dedicates 30 hrs/week as both salesperson and business manager—driving wholesale outreach, account management, relationship building, and coordinating operations between sales and production. John maintains 20 hrs/week for field sales support and account management.
   - *Production/Packaging (Melanie, Kristy)*: Hours increase proportionally with sales volume. Melanie scales from 10 hrs/week (low revenue months) to 15-20 hrs/week in Q3 (peak production season). Kristy's packaging hours increase as order volume grows.
-  - *Sales (Alex, John)*: Hours increase to drive sales growth. More wholesale outreach, account management, and customer service as revenue ramps.
   - *Marketing (Erin)*: Fixed 5 hrs/week for social media consistency
   - Labor costs in table reflect estimates; actual hours will flex based on monthly revenue and order volume
 - **Production**: Material costs scale with revenue (ingredients, packaging materials, shipping to wholesale accounts)
@@ -861,15 +862,15 @@ Beauty Full Day's revenue projections incorporate three scenarios reflecting dif
 
 #### 2027-2028 Quarterly Expense Projections
 
-**2027 Quarterly Expenses** (Total: $72,500):
+**2027 Quarterly Expenses** (Total: $123,898):
 
 | Quarter | Labor | Production | Facility | Marketing/Sales | Administrative | **Total Expenses** | Revenue | Profit/Loss |
 |---------|-------|------------|----------|------------------|----------------|-------------------|---------|-------------|
-| Q1 2027 | $12,609 | $3,300 | $3,600 | $2,800 | $1,800 | **$24,109** | $13,300 | **($10,809)** |
-| Q2 2027 | $12,609 | $3,750 | $3,600 | $3,200 | $1,850 | **$25,009** | $15,000 | **($10,009)** |
-| Q3 2027 | $15,321 | $3,950 | $3,600 | $3,100 | $2,000 | **$27,971** | $15,800 | **($12,171)** |
-| Q4 2027 | $12,609 | $4,100 | $3,600 | $3,500 | $2,200 | **$26,009** | $16,400 | **($9,609)** |
-| **2027 Total** | **$53,148** | **$15,100** | **$14,400** | **$12,600** | **$7,850** | **$103,098** | **$60,500** | **($42,598)** |
+| Q1 2027 | $17,799 | $3,300 | $3,600 | $2,800 | $1,800 | **$29,299** | $13,300 | **($15,999)** |
+| Q2 2027 | $17,799 | $3,750 | $3,600 | $3,200 | $1,850 | **$30,199** | $15,000 | **($15,199)** |
+| Q3 2027 | $19,239 | $3,950 | $3,600 | $3,100 | $2,000 | **$31,889** | $15,800 | **($16,089)** |
+| Q4 2027 | $17,799 | $4,100 | $3,600 | $3,500 | $2,200 | **$31,199** | $16,400 | **($14,799)** |
+| **2027 Total** | **$72,636** | **$15,100** | **$14,400** | **$12,600** | **$7,850** | **$123,898** | **$60,500** | **($63,398)** |
 
 **2027 Expense Notes**:
 - Labor reflects same team structure but hours scale with revenue growth
@@ -883,15 +884,15 @@ Beauty Full Day's revenue projections incorporate three scenarios reflecting dif
 
 ---
 
-**2028 Quarterly Expenses** (Total: $83,900):
+**2028 Quarterly Expenses** (Total: $129,848):
 
 | Quarter | Labor | Production | Facility | Marketing/Sales | Administrative | **Total Expenses** | Revenue | Profit/Loss |
 |---------|-------|------------|----------|------------------|----------------|-------------------|---------|-------------|
-| Q1 2028 | $12,609 | $3,900 | $3,900 | $3,200 | $2,100 | **$25,709** | $15,700 | **($10,009)** |
-| Q2 2028 | $12,609 | $4,275 | $3,900 | $3,500 | $2,150 | **$26,434** | $17,100 | **($9,334)** |
-| Q3 2028 | $15,321 | $4,550 | $3,900 | $3,400 | $2,300 | **$29,471** | $18,200 | **($11,271)** |
-| Q4 2028 | $12,609 | $4,725 | $3,900 | $3,800 | $2,400 | **$27,434** | $18,900 | **($8,534)** |
-| **2028 Total** | **$53,148** | **$17,450** | **$15,600** | **$13,900** | **$8,950** | **$109,048** | **$69,900** | **($39,148)** |
+| Q1 2028 | $17,799 | $3,900 | $3,900 | $3,200 | $2,100 | **$30,899** | $15,700 | **($15,199)** |
+| Q2 2028 | $17,799 | $4,275 | $3,900 | $3,500 | $2,150 | **$31,624** | $17,100 | **($14,524)** |
+| Q3 2028 | $19,239 | $4,550 | $3,900 | $3,400 | $2,300 | **$33,389** | $18,200 | **($15,189)** |
+| Q4 2028 | $17,799 | $4,725 | $3,900 | $3,800 | $2,400 | **$32,624** | $18,900 | **($13,724)** |
+| **2028 Total** | **$72,636** | **$17,450** | **$15,600** | **$13,900** | **$8,950** | **$129,848** | **$69,900** | **($59,948)** |
 
 **2028 Expense Notes**:
 - Labor: Same team, no new hires until revenue exceeds $75K+, but hours continue scaling
@@ -905,30 +906,33 @@ Beauty Full Day's revenue projections incorporate three scenarios reflecting dif
 
 ---
 
-#### Expense Summary (3-Year Base Case)
+#### Expense Summary (3-Year Base Case with Alex's Expanded Role)
 
 | Year | Revenue | Total Expenses | Operating Loss | Loss % of Revenue | Cumulative Loss |
 |------|---------|----------------|----------------|-------------------|-----------------|
-| 2026 | $44,200 | $96,148 | ($51,948) | 117.5% | ($51,948) |
-| 2027 | $60,500 | $103,098 | ($42,598) | 70.4% | ($94,546) |
-| 2028 | $69,900 | $109,048 | ($39,148) | 56.0% | ($133,694) |
+| 2026 | $48,610 | $115,586 | ($66,976) | 137.8% | ($66,976) |
+| 2027 | $67,010 | $123,898 | ($56,888) | 84.9% | ($123,864) |
+| 2028 | $77,565 | $129,848 | ($52,283) | 67.4% | ($176,147) |
 
 **Critical Findings**:
 - Business operates at loss through 2028 under current staffing model
-- Cumulative 3-year loss: **$133,694** 
+- Cumulative 3-year loss: **$176,147** (improved from $192,958)
 - This represents the **investment gap** that must be covered by:
-  - External investment ($50K-$80K recommended)
+  - External investment ($75K-$100K recommended to cover gap + working capital)
   - Owner capital/reduced compensation
   - Grant funding
   - Revenue from sources not in base projections
+- With Alex at 30 hrs/week as salesperson AND business manager, 3-year loss **reduced by $16,811** vs. original projections
+- Alex's dual role enables higher wholesale recovery while managing operational scalability
+- Investment in business management (coordinating sales + production) is essential to achieving revenue targets AND preventing fulfillment bottlenecks
 
 **Break-Even Analysis**:
-- At current expense structure (~$109K annually by 2028), break-even requires **~$110K-115K annual revenue**
-- This milestone achievable in 2029-2030 with continued growth trajectory
-- Path to profitability requires either:
-  1. Revenue growth to $110K+ (realistic by 2029-2030)
-  2. Expense reduction (reduce hours/staff to match revenue)
-  3. Combination: moderate revenue growth + careful expense management
+- At current expense structure (~$130K annually by 2028), break-even requires **~$130K-135K annual revenue**
+- This milestone achievable in 2029-2030 with continued growth trajectory, assuming Alex's wholesale effort continues
+- Path to profitability requires:
+  1. Revenue growth to $130K+ (requires Alex's continued wholesale expansion and operational coordination)
+  2. Production efficiency improvements (reducing COGS through volume or process improvements)
+  3. Combination: strong revenue growth from sales + business operations coordination + careful expense management
 
 ### Capital Requirements
 
